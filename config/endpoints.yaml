@@ -1,0 +1,6 @@
+register: /register
+login: /login
+
+virtual_service:
+  list: /api/virtualservice
+  by_uuid: /api/virtualservice/{uuid}

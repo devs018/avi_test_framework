@@ -1,0 +1,5 @@
+testcases:
+  - name: disable_backend_vs
+    target_vs_name: backend-vs-t1r_1000-1
+    action:
+      enabled: false
